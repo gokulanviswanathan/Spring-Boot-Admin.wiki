@@ -1,5 +1,3 @@
-# Spring Boot Admin Wiki
-
 ## Page overview
 
 This page provides overall information about Spring Boot Admin tool
