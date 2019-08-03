@@ -1,0 +1,1 @@
+You are reading to Spring Boot Admin wiki
