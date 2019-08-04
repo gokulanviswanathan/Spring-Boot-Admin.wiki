@@ -19,7 +19,7 @@ So Engineering folks from CodeCentric developed a tool named Spring Boot Admin t
 8.	Allow actuator URI path in Security Configuration class
 
 ## Running this code in Development Environment
-Code is runnable on a standalone PC having Java 1.8, STS IDE
+Code is runnable on a standalone PC having Java 1.8, STS IDE, MySQL
 1.	Checkout the repository
 2.	Import the projects into STS workspace
 3.	Do Maven -> Update project
