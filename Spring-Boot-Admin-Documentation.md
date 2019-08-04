@@ -34,6 +34,9 @@ Code is runnable on a standalone PC having Java 1.8, STS IDE, MySQL
 ## Courtesy
 Banner text of the projects created using [devops.datenkollektiv.de](https://devops.datenkollektiv.de/banner.txt/index.html)
 
+## Out of Scope
+Part of test coverage, JUnit test cases will be added to this repository later in sometime
+
 ## Output Screens
 ### Login
 ![Login](https://github.com/GokulanYahoo/Spring-BootAdmin/blob/master/screenshots/1-Login.JPG)
